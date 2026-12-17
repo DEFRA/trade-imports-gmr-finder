@@ -2,7 +2,7 @@
   <PropertyGroup>
     <AssemblyName>Defra.TradeImportsGmrFinder.GvmsClient.Tests</AssemblyName>
     <RootNamespace>Defra.TradeImportsGmrFinder.GvmsClient.Tests</RootNamespace>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <IsPackable>false</IsPackable>
@@ -12,6 +12,7 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
+    <PackageReference Include="Microsoft.AspNetCore.WebUtilities" Version="11.0.1" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.0.1" />
     <PackageReference Include="Verify.XunitV3" Version="31.7.1" />
     <PackageReference Include="WireMock.Net" Version="2.15.0" />
@@ -41,5 +42,8 @@
     <None Update="Client\GvmsApiClientTests.ShouldSearchByTrnResults.verified.txt">
       <DependentUpon>GvmsApiClientTests.cs</DependentUpon>
     </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="obj\Debug\" />
   </ItemGroup>
 </Project>
