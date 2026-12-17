@@ -17,7 +17,7 @@ The solution includes:
 
 ## Quick Start
 
-1. Install the [.NET 10 SDK](https://dotnet.microsoft.com/) and Docker.
+1. Install the [.NET 11 SDK](https://dotnet.microsoft.com/) and Docker.
 2. Copy `.env.example` (repo root) to `.env` and fill in the secrets.
 3. Run via Docker
    ```bash
